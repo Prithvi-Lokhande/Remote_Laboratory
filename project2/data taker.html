@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Take data from user</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body {
+    background-color: rgb(188, 213, 205);
+  }
+</style>
+
+<body>
+  <div id="clockdiv"></div>
+  <h1>Inverting Amplifier</h1>
+  <div class="flex">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/2Y6EILEFxWM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <div class="data">
+      <span id="form">
+        <form id="myForm">
+          <h3>Feed register</h3>
+          <select class="select" onchange="changefeed(this.value)">
+            <option value="1k">1k</option>
+            <option value="2k">2k</option>
+            <option value="3k">3k</option>
+          </select>
+          <br>
+          <h3>Input register</h3>
+          <select class="select" onchange="changeinput(this.value)">
+            <option value="10k">10k</option>
+            <option value="20k">20k</option>
+            <option value="30k">30k</option>
+          </select>
+          <br>
+
+      </span>
+    </div>
+  </div>
+
+
+
+  <script src="https://www.gstatic.com/firebasejs/7.14.2/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/7.14.2/firebase-database.js"></script>
+
+  <script>
+    // Your web app's Firebase configuration
+    var firebaseConfig = {
+    apiKey: "AIzaSyCOgfrloizGd1NkpSi8UNeC-cMzCApWccw",
+  authDomain: "data-1853f.firebaseapp.com",
+  databaseURL: "https://data-1853f-default-rtdb.firebaseio.com",
+  projectId: "data-1853f",
+  storageBucket: "data-1853f.appspot.com",
+  messagingSenderId: "624503609800",
+  appId: "1:624503609800:web:8a84df61e0dd73dd1bc8fd",
+  measurementId: "G-17XBMR9YS5"
+    };
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+
+    const db = firebase.database();
+
+    const myForm = document.querySelector('#myForm');
+    function changefeed(val1) {
+      if (val1 == "1k") {
+        db.ref('user').update({
+          feed: "1k"
+        });
+        alert("1k");
+      }
+      else if (val1 == "2k") {
+        db.ref('user').update({
+          feed: "2k"
+        });
+      }
+      else if (val1 == "3k") {
+        db.ref('user').update({
+          feed: "3k"
+        });
+      }
+    }
+
+    function changeinput(val2) {
+      if (val2 == "10k") {
+        db.ref('user').update({
+          input: "10k"
+        });
+      }
+      else if (val2 == "20k") {
+        db.ref('user').update({
+          input: "20k"
+        });
+      }
+      else if (val2 == "30k") {
+        db.ref('user').update({
+          input: "30k"
+        });
+      }
+    }
+
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+
+.eq-c{
+	text-align: center;
+}
+.fraction {
+  display: inline-block;
+  vertical-align: middle; 
+  margin: 0 0.2em 0.4ex;
+  text-align: center;
+  align-items: center;
+}
+.info{
+	margin-left: 150px;
+	margin-right: 150px;
+	margin-top: 20px;
+	padding: 30px;
+	background: rgb(208, 206, 206);
+}
+.btn1{
+	background-color: #9389eb;
+  color: white;
+  padding: 6px 6px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 10px;
+    margin: 10px;
+}
+.btn1:hover{
+	background-color: antiquewhite;
+}
+
+

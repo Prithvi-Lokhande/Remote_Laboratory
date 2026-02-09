@@ -1,0 +1,65 @@
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: #fff;
+    background-color: #760574;
+}
+.content{
+	display: flex;
+	    align-items: center;
+		align-content: center;
+    flex-wrap: wrap;
+    justify-content: center;
+	
+	margin:0px 50px;
+	padding: 10px;
+	flex-direction: column;
+}
+
+.con{
+	margin-bottom: 10px;
+	text-align: center;
+	
+	width:800px;
+	
+}
+.headline{
+	background-color: #bbaebb;
+	border-top-left-radius: 15px;
+	border-top-right-radius: 15px;
+	font-family: 'Pacifico', cursive;
+	font-size: 30px;
+	padding: 10px;
+}
+.para{
+	font-size: 20px;
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+	border-bottom-left-radius: 15px;
+	border-bottom-right-radius: 15px;
+	background-color: #bbaebb;
+	color: #760574;
+	font-family: 'Shadows Into Light', cursive;
+	font-weight: bold;
+	padding: 10px;
+}
+.headline1{
+	background-color: #760574;
+	font-family: 'Pacifico', cursive;
+	border-top-left-radius: 15px;
+	border-top-right-radius: 15px;
+	color: #fff;
+	padding: 10px;
+	font-size: 30px;
+}
+.para1{
+	font-size: 20px;
+	color: #bbaebb;
+	background-color: #760574;
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+	border-bottom-left-radius: 15px;
+	border-bottom-right-radius: 15px;
+	font-family: 'Shadows Into Light', cursive;
+	font-weight: bold;
+	padding: 10px;
+}
